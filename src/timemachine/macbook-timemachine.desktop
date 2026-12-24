@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Ampulheta
+X-Pomar-Nome=timemachine
+Name[en]=Ampulheta
+X-Pomar-Name[en]={timemachine}
+GenericName=Backup
+Comment=Backups automáticos da pasta pessoal e restauração de arquivos
+Exec=macbook-timemachine
+Icon=deja-dup
+Terminal=false
+Categories=System;Utility;Archiving;Qt;
+Keywords=backup;cópia;restaurar;ampulheta;máquina do tempo;deja-dup;timeshift;
+X-Pomar-Keywords=backup;cópia;restaurar;{palavras.timemachine}deja-dup;timeshift;
+StartupWMClass=macbook-timemachine
+Actions=entrar;backup;
+
+[Desktop Action entrar]
+Name=Entrar na Ampulheta
+X-Pomar-Nome=Entrar {no:timemachine}
+Exec=macbook-timemachine --restaurar
+
+[Desktop Action backup]
+Name=Fazer Backup Agora
+Exec=macbook-timemachine --backup-agora --manual

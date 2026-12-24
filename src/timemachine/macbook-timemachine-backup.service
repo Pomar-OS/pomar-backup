@@ -1,0 +1,12 @@
+[Unit]
+Description=Ampulheta: backup da pasta pessoal
+X-Pomar-Description={timemachine}: backup da pasta pessoal
+ConditionPathExists=%h/.config/macbook-timemachine/config.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/macbook-timemachine --backup-agora
+Nice=19
+IOSchedulingClass=idle
+TimeoutStartSec=12h
+KillMode=mixed
