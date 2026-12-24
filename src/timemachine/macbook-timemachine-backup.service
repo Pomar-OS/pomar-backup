@@ -1,5 +1,5 @@
 [Unit]
-Description=Ampulheta: backup da pasta pessoal
+Description=Backup: backup da pasta pessoal
 X-Pomar-Description={timemachine}: backup da pasta pessoal
 ConditionPathExists=%h/.config/macbook-timemachine/config.json
 

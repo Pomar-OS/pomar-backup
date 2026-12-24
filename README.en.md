@@ -1,12 +1,12 @@
 [🇧🇷 Português](README.md) · 🇺🇸 English
 
-# Pomar Hourglass
+# Pomar Backup
 
 Automatic backups of your home folder to an external disk, with hourly, daily and weekly history.
 
-Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Ampulheta**).
+Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the Mac way of working to any computer running Ubuntu 24.04, especially old Macs. Development happens in `pomar-os`; this repository is a copy synced on every release, for anyone who wants to study or reuse just this program. The interface is in Brazilian Portuguese (in Pomar OS this app is called **Backup**).
 
-![Hourglass](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/ampulheta.webp)
+![Backup](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/backup.webp)
 
 ## What it does
 

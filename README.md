@@ -1,12 +1,12 @@
 🇧🇷 Português · [🇺🇸 English](README.en.md)
 
-# Pomar Ampulheta
+# Pomar Backup
 
 Cópias de segurança automáticas da pasta pessoal num disco externo, com histórico por hora, dia e semana.
 
 Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jeito do Mac a qualquer computador com Ubuntu 24.04, principalmente aos Macs antigos. O desenvolvimento acontece no `pomar-os`; este repositório é uma cópia sincronizada a cada versão, para quem quer estudar ou reaproveitar só este programa.
 
-![Ampulheta](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/ampulheta.webp)
+![Backup](https://raw.githubusercontent.com/Pomar-OS/pomar-os/main/docs/imagens/backup.webp)
 
 ## O que faz
 

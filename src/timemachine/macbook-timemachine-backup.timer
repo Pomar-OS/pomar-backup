@@ -1,5 +1,5 @@
 [Unit]
-Description=Ampulheta: backup a cada hora
+Description=Backup: backup a cada hora
 X-Pomar-Description={timemachine}: backup a cada hora
 
 [Timer]
