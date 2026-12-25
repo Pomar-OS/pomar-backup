@@ -1646,6 +1646,8 @@ class Espaco(QWidget):
         self.anim.valueChanged.connect(self._anim)
         for seq, f in (('Esc', self.close), ('Ctrl+Up', lambda: self.ir(self.i - 1)),
                        ('Ctrl+Down', lambda: self.ir(self.i + 1)), ('Backspace', self.subir),
+                       # ⌘↑/⌘↓ chegam do keyd como Ctrl+Home/Ctrl+End
+                       ('Ctrl+Home', lambda: self.ir(self.i - 1)), ('Ctrl+End', lambda: self.ir(self.i + 1)),
                        ('Alt+Up', self.subir), ('Ctrl+W', self.close)):
             QShortcut(QKeySequence(seq), self, f)
         self.carregar()
